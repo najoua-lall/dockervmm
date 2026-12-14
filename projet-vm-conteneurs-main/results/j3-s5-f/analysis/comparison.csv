@@ -1,0 +1,26 @@
+scenario,profile,level,metric,unit,vm_mean,vm_ci95,docker_mean,docker_ci95,diff_abs_docker_minus_vm,diff_pct_vs_vm,n_vm,n_docker,verdict
+s5,A,1,ab_failed_requests,count,0.0,0.0,0.0,0.0,0.0,,10,10,IC qui se recouvrent : pas de conclusion sans test complémentaire
+s5,A,1,ab_p50_ms,ms,6.9,0.22619999999999998,7.0,0.0,0.09999999999999964,1.4492753623188352,10,10,IC qui se recouvrent : pas de conclusion sans test complémentaire
+s5,A,1,ab_p90_ms,ms,11.0,6.538532190025526,8.4,0.36938305321170317,-2.5999999999999996,-23.63636363636363,10,10,IC qui se recouvrent : pas de conclusion sans test complémentaire
+s5,A,1,ab_p95_ms,ms,13.9,11.590282379648912,9.0,0.0,-4.9,-35.251798561151084,10,10,IC qui se recouvrent : pas de conclusion sans test complémentaire
+s5,A,1,ab_p99_ms,ms,18.5,19.482548791161797,10.0,0.5840458886080784,-8.5,-45.945945945945944,10,10,IC qui se recouvrent : pas de conclusion sans test complémentaire
+s5,A,1,ab_rps,req/s,9019.317,1086.023931173726,9313.673999999999,259.3768334141494,294.35699999999997,3.263628498698959,10,10,IC qui se recouvrent : pas de conclusion sans test complémentaire
+s5,A,1,r2000_p50_ms,ms,4.002,0.4334129470331961,3.999,0.4606372305448181,-0.0029999999999996696,-0.07496251874062143,10,10,IC qui se recouvrent : pas de conclusion sans test complémentaire
+s5,A,1,r2000_p90_ms,ms,888.372,1425.1100613248982,137.17399999999998,226.01047031160937,-751.198,-84.55894602711477,10,10,IC qui se recouvrent : pas de conclusion sans test complémentaire
+s5,A,1,r2000_p99_ms,ms,2011.8669999999997,2060.3402440593495,533.258,506.7883032059797,-1478.6089999999997,-73.49437114878866,10,10,IC qui se recouvrent : pas de conclusion sans test complémentaire
+s5,A,1,r2000_rps,req/s,1988.65,10.490300413006272,1982.5400000000002,17.978264120269248,-6.1099999999999,-0.30724360747240087,10,10,IC qui se recouvrent : pas de conclusion sans test complémentaire
+s5,A,1,r2000_socket_errors,count,27.0,15.91,32.0,,5.0,18.51851851851852,4,1,IC indisponible (moins de 2 essais)
+s5,A,1,r5000_p50_ms,ms,3.157,0.10848432935682464,3.2079999999999997,0.08347294229868739,0.05099999999999971,1.6154577130186796,10,10,IC qui se recouvrent : pas de conclusion sans test complémentaire
+s5,A,1,r5000_p90_ms,ms,310.377,691.0726993255568,28.198,52.60162508859679,-282.17900000000003,-90.91491959777947,10,10,IC qui se recouvrent : pas de conclusion sans test complémentaire
+s5,A,1,r5000_p99_ms,ms,729.15,1071.3950605303644,390.30800000000005,488.8801091770216,-338.8419999999999,-46.470822190221476,10,10,IC qui se recouvrent : pas de conclusion sans test complémentaire
+s5,A,1,r5000_rps,req/s,4979.699999999999,17.02431385778115,4987.326999999999,0.47738442818753557,7.6270000000004075,0.15316183705846556,10,10,IC qui se recouvrent : pas de conclusion sans test complémentaire
+s5,A,1,r5000_socket_errors,count,32.0,,64.0,,32.0,100.0,1,1,IC indisponible (moins de 2 essais)
+s5,A,1,r500_p50_ms,ms,5.845999999999999,1.00864910964319,5.642,0.7917703702059077,-0.20399999999999885,-3.4895655148819515,10,10,IC qui se recouvrent : pas de conclusion sans test complémentaire
+s5,A,1,r500_p90_ms,ms,182.989,172.40646468471488,313.06399999999996,292.27458326153146,130.07499999999996,71.08350775183206,10,10,IC qui se recouvrent : pas de conclusion sans test complémentaire
+s5,A,1,r500_p99_ms,ms,964.9220000000001,555.5483195456038,1049.047,763.6042362901305,84.12499999999989,8.718321273636613,10,10,IC qui se recouvrent : pas de conclusion sans test complémentaire
+s5,A,1,r500_rps,req/s,497.30099999999993,2.9034746477977045,497.209,4.077148521818165,-0.0919999999999277,-0.018499862256445836,10,10,IC qui se recouvrent : pas de conclusion sans test complémentaire
+s5,A,1,r500_socket_errors,count,32.0,,32.0,0.0,0.0,0.0,1,3,IC indisponible (moins de 2 essais)
+s5,A,1,sat_p50_ms,ms,1.455,0.06678329147324198,1.589,0.053150315182508547,0.1339999999999999,9.20962199312714,10,10,IC disjoints : différence statistiquement significative
+s5,A,1,sat_p90_ms,ms,5.168,0.5974592471591682,9.778,0.7464965566806052,4.61,89.20278637770899,10,10,IC disjoints : différence statistiquement significative
+s5,A,1,sat_p99_ms,ms,12.687999999999999,2.6515336000465837,29.695,1.9281366371966484,17.007,134.04003783102146,10,10,IC disjoints : différence statistiquement significative
+s5,A,1,sat_rps,req/s,62485.71699999999,3993.4540554931045,51044.721000000005,850.4358558296166,-11440.995999999985,-18.309777896923208,10,10,IC disjoints : différence statistiquement significative

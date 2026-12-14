@@ -1,0 +1,5 @@
+p50_ms 4.72 ms
+p90_ms 6480 ms
+p99_ms 9930 ms
+socket_errors 32 count
+rps 1995.48 req/s

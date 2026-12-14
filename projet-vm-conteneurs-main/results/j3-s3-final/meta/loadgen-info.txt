@@ -1,0 +1,9 @@
+date : 2026-12-08T20:36:05+00:00
+commit : 1b13185
+scénarios : s3 ; environnements : vm docker ; mode court : 0
+machine de charge : Linux 7.0.0-44-generic #44-Ubuntu SMP PREEMPT_DYNAMIC Fri Nov  6 02:38:04 UTC 2026 x86_64
+wrk debian/4.1.0-4build3 [epoll] Copyright (C) 2012 Will Glozer
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+iperf 3.20 (cJSON 1.7.15)
+jq-1.8.1
+wrk2 : /usr/local/bin/wrk2

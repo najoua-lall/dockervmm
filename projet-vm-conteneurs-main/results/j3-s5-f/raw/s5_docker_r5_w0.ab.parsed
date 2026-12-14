@@ -1,0 +1,6 @@
+failed_requests 0 count
+rps 8830.40 req/s
+p50_ms 7 ms
+p90_ms 9 ms
+p95_ms 9 ms
+p99_ms 10 ms
